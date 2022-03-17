@@ -18,7 +18,8 @@ Cách đọc khác :
 3: Excute + write  => -wx 
 4: read                 => r--
 5: reaed + excute => r-x
-6: read + write + excute  => rwx
+6: read + write => rw-
+7: read + write + excute  => rwx
 
 Lệnh set quyền cho file or folder :
 chmod [quyền] [tên file hoặc thư mục]
