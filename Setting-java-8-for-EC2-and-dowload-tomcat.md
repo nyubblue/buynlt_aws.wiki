@@ -65,3 +65,6 @@ sudo systemctl daemon-reload
 sudo systemctl enable tomcat9.service
 sudo systemctl start tomcat9
 sudo systemctl stop tomcat9
+
+check status :
+sudo systemctl status tomcat
