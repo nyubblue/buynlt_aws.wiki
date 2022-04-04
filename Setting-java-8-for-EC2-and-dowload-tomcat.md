@@ -1,5 +1,5 @@
 
-![764a3df01a54d60a8f45](https://user-images.githubusercontent.com/43179688/161570830-23624fb5-69d3-44e4-9d8c-a1b8e7fa6002.jpg)
+
 💯 
 sudo yum install java-1.8.0
 
