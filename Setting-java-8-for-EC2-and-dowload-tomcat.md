@@ -68,3 +68,39 @@ sudo systemctl stop tomcat9
 
 check status :
 sudo systemctl status tomcat
+
+
+
+
+
+
+
+
+
+
+
+
+NOTE
+
+
+[Unit]
+Description=Tomcat Server
+After=syslog.target network.target
+
+[Service]
+Type=forking
+User=tomcat
+Group=tomcat
+
+Environment=JAVA_HOME=/usr/lib/jvm/jre
+Environment='JAVA_OPTS=-Djava.awt.headless=true'
+Environment=CATALINA_HOME=/usr/share/tomcat9
+Environment=CATALINA_BASE=/usr/share/tomcat9
+Environment=CATALINA_PID=/usr/share/tomcat9/temp/tomcat.pid
+Environment='CATALINA_OPTS=-Xms512M -Xmx1024M'
+ExecStart=/usr/share/tomcat9/bin/catalina.sh start
+ExecStop=/usr/share/tomcat9/bin/catalina.sh stop
+
+[Install]
+WantedBy=multi-user.target
+![MicrosoftTeams-image (1)](https://user-images.githubusercontent.com/43179688/161570684-4d3bd48c-b53b-4f1a-9518-9f101ad8d06f.png)
